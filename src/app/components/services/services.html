@@ -1,0 +1,16 @@
+<div class="container my-4">
+  <div class="mb-4">
+    <h1>My Services</h1>
+    <p class="text-center h3">What I Can Do <span class="text fw-bolder">FOR YOU</span></p>
+  </div>
+  <div class="row g-4">
+    @for (item of services; track $index) {
+      <div class="col-12 col-md-6">
+        <div class="card">
+          <h2>{{ item.title }}</h2>
+          <p>{{ item.description }}</p>
+        </div>
+      </div>
+    }
+  </div>
+</div>

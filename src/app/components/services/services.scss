@@ -1,0 +1,35 @@
+.card {
+  background: #171717;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  cursor: pointer;
+  color: whitesmoke;
+  height: 150px;
+  padding: 10px;
+  h2 {
+    text-align: center;
+    color: #5b02b5;
+    font-size: x-large;
+    font-weight: 600;
+  }
+  &:hover {
+    transform: translateY(-8px);
+
+    border-color: #a855f7;
+
+    box-shadow:
+      0 10px 30px rgba(168, 85, 247, 0.15),
+      0 0 20px rgba(168, 85, 247, 0.12),
+      inset 0 0 15px rgba(168, 85, 247, 0.04);
+  }
+}
+h1 {
+  text-align: center;
+  color: #5b02b5;
+  font-weight: 800;
+}
+.text {
+  color: #22c55e;
+}

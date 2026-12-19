@@ -1,0 +1,98 @@
+<section class="contact-section" id="contact">
+  <div class="container">
+    <!-- Section Header -->
+    <div class="section-header text-center">
+      <span class="section-subtitle text-success fw-bolder">Contact Me</span>
+      <h1>Let's Get In <span class="text-success">Touch</span></h1>
+      <p>
+        Have a project, job opportunity, or just want to say hello?
+        <br />
+        I'd be happy to hear from you.
+      </p>
+    </div>
+
+    <div class="row align-items-start contact-content">
+      <!-- Contact Info -->
+      <div class="col-lg-5">
+        <div class="contact-info">
+          <a href="mailto:7sam3mad@gmail.com" class="contact-item">
+            <div class="contact-icon">
+              <i class="bi bi-envelope"></i>
+            </div>
+            <div>
+              <h5>Email</h5>
+              <p>7sam3mad@gmail.com</p>
+            </div>
+          </a>
+
+          <a
+            href="https://www.linkedin.com/in/hossam-emad-591ba522b/"
+            target="_blank"
+            class="contact-item"
+          >
+            <div class="contact-icon">
+              <i class="bi bi-linkedin"></i>
+            </div>
+            <div>
+              <h5>LinkedIn</h5>
+              <p>https://www.linkedin.com/in/hossam-emad-591ba522b/</p>
+            </div>
+          </a>
+
+          <a href="https://github.com/HossamEmad512" target="_blank" class="contact-item">
+            <div class="contact-icon">
+              <i class="bi bi-github"></i>
+            </div>
+            <div>
+              <h5>GitHub</h5>
+              <p>github.com/HossamEmad512</p>
+            </div>
+          </a>
+        </div>
+      </div>
+
+      <!-- Contact Form -->
+      <div class="col-lg-7">
+        <form class="contact-form" (ngSubmit)="sendMessage()">
+          <div class="form-group">
+            <i class="bi bi-person"></i>
+            <input
+              type="text"
+              name="name"
+              [(ngModel)]="contact.name"
+              placeholder="Your Name"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <i class="bi bi-envelope"></i>
+            <input
+              type="email"
+              name="email"
+              [(ngModel)]="contact.email"
+              placeholder="Your Email"
+              required
+            />
+          </div>
+
+          <div class="form-group textarea-group">
+            <i class="bi bi-chat-left-text"></i>
+            <textarea
+              name="message"
+              [(ngModel)]="contact.message"
+              placeholder="Your Message..."
+              rows="5"
+              required
+            ></textarea>
+          </div>
+
+          <button type="submit" class="send-btn btn btn-success">
+            <i class="bi bi-send"></i>
+            Send Message
+          </button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,75 @@
+<div class="container my-4">
+  <div class="mb-4">
+    <h1>My Skills</h1>
+    <p class="text-center h5">
+      Technologies and tools I use to turn ideas into reliable
+      <span class="text fw-bolder">SOFTWARE SOLUTIONS</span>
+    </p>
+  </div>
+  <div class="row g-3 justify-content-between">
+    <div class="card ms-2 ms-md-0 mt-3 col-md-6 col-10" id="card">
+      <div class="content">
+        <h2>Frontend Development</h2>
+        <p>
+          Building modern, responsive, and user-friendly interfaces with a focus on performance and
+          user experience.
+        </p>
+        <ul class="skills list-unstyled row">
+          @for (item of skills; track $index) {
+            @if (item.category == 'Frontend Development') {
+              <li class="col-3 btn m-1">{{ item.title }}</li>
+            }
+          }
+        </ul>
+      </div>
+    </div>
+    <div class="card ms-2 ms-md-0 mt-3 col-md-6 col-10" id="card">
+      <div class="content">
+        <h2>Backend Development</h2>
+        <p>
+          Developing robust backend systems, RESTful APIs, and scalable business logic using modern
+          .NET technologies.
+        </p>
+        <ul class="skills list-unstyled row">
+          @for (item of skills; track $index) {
+            @if (item.category == 'Backend Development') {
+              <li class="col-3 btn m-1">{{ item.title }}</li>
+            }
+          }
+        </ul>
+      </div>
+    </div>
+    <div class="card ms-2 ms-md-0 mt-3 col-md-6 col-10" id="card">
+      <div class="content">
+        <h2>Software Engineering</h2>
+        <p>
+          Applying software engineering principles and modern development tools to build clean,
+          maintainable, and reliable applications.
+        </p>
+        <ul class="skills list-unstyled row">
+          @for (item of skills; track $index) {
+            @if (item.category == 'Software Engineering') {
+              <li class="col-3 btn m-1">{{ item.title }}</li>
+            }
+          }
+        </ul>
+      </div>
+    </div>
+    <div class="card ms-2 ms-md-0 mt-3 col-md-6 col-10" id="card">
+      <div class="content">
+        <h2>Tools</h2>
+        <p>
+          Using modern development tools to manage code, collaborate efficiently, test APIs, and
+          streamline the software development workflow.
+        </p>
+        <ul class="skills list-unstyled row">
+          @for (item of skills; track $index) {
+            @if (item.category == 'Tools') {
+              <li class="col-3 btn m-1">{{ item.title }}</li>
+            }
+          }
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>

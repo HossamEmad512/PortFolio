@@ -1,0 +1,39 @@
+h1 {
+  text-align: center;
+  color: #5b02b5;
+  font-weight: 800;
+}
+.text {
+  color: #22c55e;
+}
+.card {
+  background: #191b24;
+  border: 1px solid rgba(168, 85, 247, 0.25);
+  border-radius: 20px;
+  transition: all 0.3s ease;
+  color: whitesmoke;
+  &:hover {
+    transform: translateY(-4px);
+    border-color: #a855f7;
+    box-shadow: 0 8px 30px rgba(168, 85, 247, 0.12);
+  }
+  .content {
+    h2 {
+      padding-top: 10px;
+      text-align: center;
+    }
+    min-width: 72%;
+    padding-left: 10px;
+    ul {
+      li {
+        margin-top: 10px;
+      }
+    }
+  }
+  .button {
+    a {
+      width: 200px;
+      border-radius: 20px;
+    }
+  }
+}

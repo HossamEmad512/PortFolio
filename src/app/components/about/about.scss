@@ -1,0 +1,73 @@
+.img img {
+  width: 250px;
+  height: 250px;
+  border-radius: 50%;
+
+  box-shadow:
+    0 0 10px rgba(168, 85, 247, 0.5),
+    0 0 25px rgba(168, 85, 247, 0.3),
+    0 0 45px rgba(168, 85, 247, 0.15);
+  &:hover {
+    transform: scale(1.03);
+
+    box-shadow:
+      0 0 15px rgba(168, 85, 247, 0.7),
+      0 0 35px rgba(168, 85, 247, 0.4),
+      0 0 60px rgba(168, 85, 247, 0.2);
+  }
+}
+.content {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  h2 {
+    border-left: 4px solid #a855f7;
+    font-weight: 700;
+    padding-left: 10px;
+  }
+  p {
+    margin-top: 15px;
+    padding-left: 10px;
+  }
+  .buttons {
+    a {
+      color: whitesmoke;
+      font-weight: bold;
+      padding: 10px;
+      margin: 10px;
+    }
+  }
+}
+.card {
+  margin: 10px;
+  background: #191b24;
+  border: 1px solid rgba(168, 85, 247, 0.25);
+  border-radius: 16px;
+  padding: 25px;
+  min-height: 100%;
+  transition: all 0.3s ease;
+  color: whitesmoke;
+  &:hover {
+    transform: translateY(-5px);
+    border-color: #a855f7;
+    box-shadow: 0 10px 30px rgba(168, 85, 247, 0.18);
+  }
+  ul {
+    list-style: none;
+    li {
+      margin-top: 10px;
+      font-size: small;
+      font-weight: bold;
+    }
+  }
+  .interests {
+    li {
+      background-color: #101113;
+      border: 1px solid #a855f7;
+      border-radius: 10px;
+      width: 100%;
+      font-size: larger;
+      font-weight: 600;
+    }
+  }
+}
